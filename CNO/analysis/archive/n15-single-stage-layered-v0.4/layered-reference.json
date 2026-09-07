@@ -1,7 +1,7 @@
 {
   "model_name": "N15 Layered Pressure Driver 0-D v0.4",
-  "rate_library": "../rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
-  "reaction_database": "../reactions/deuterium-production-loop.json",
+  "rate_library": "../../data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
+  "reaction_database": "../../data/reactions/deuterium-production-loop.json",
   "reference_event": "oven-2-c13-to-f17",
   "core_density_kg_m3": 500.0,
   "core_radii_m": [400, 450, 500, 600, 700, 800, 1000],

@@ -1,7 +1,7 @@
 {
   "model_name": "N15 Secondary Pusher 0-D v0.2 clean separation",
-  "rate_library": "../rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
-  "reaction_database": "../reactions/deuterium-production-loop.json",
+  "rate_library": "../../data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
+  "reaction_database": "../../data/reactions/deuterium-production-loop.json",
   "q_p_n15_mev": 4.966,
   "frozen_target_geometry": {
     "r0_m": 1000.0,

@@ -397,9 +397,9 @@ Not established:
 
 ```bash
 MPLCONFIGDIR=/tmp/cno-matplotlib \
-.env/bin/python analysis/scripts/audit_n15_pusher.py \
-  --config analysis/data/n15-pusher/reference.json \
-  --output-directory analysis/results/n15-pusher-v0.1
+.env/bin/python analysis/archive/n15-pre-layered-2026-09-06/audit_n15_pusher.py \
+  --config analysis/archive/n15-pre-layered-2026-09-06/reference.json \
+  --output-directory analysis/archive/n15-pre-layered-2026-09-06/n15-pusher-v0.1
 ```
 
 The script writes the complete reactivity, fixed-T, rho-R, self-heating,

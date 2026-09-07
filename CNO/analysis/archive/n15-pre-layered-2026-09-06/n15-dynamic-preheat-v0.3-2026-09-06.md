@@ -1,6 +1,6 @@
 # N15 Secondary Pusher v0.3: Pressure-Limited Compression
 
-[← Analysis](../README.md) · [Clean energy audit](n15-secondary-pusher-v0.2-clean-separation-2026-09-06.md) · [Archived D-T-pusher model](../archive/tofel-0d-2026-09-04/README.md)
+[← Archive](README.md) · [Clean energy audit](n15-secondary-pusher-v0.2-clean-separation-2026-09-06.md) · [Archived D-T-pusher model](../tofel-0d-2026-09-04/README.md)
 
 > **Superseded for whole-system radii:** v0.3 prescribed pusher-to-target
 > coupling and therefore did not calculate the momentum exchange that sets
@@ -215,9 +215,9 @@ the reported sizes should be read as conditional design targets.
 
 ```bash
 MPLCONFIGDIR=/tmp/cno-matplotlib \
-.env/bin/python analysis/scripts/optimize_n15_dynamic_system.py \
-  --config analysis/data/n15-pusher/dynamic-preheat.json \
-  --output-directory analysis/results/n15-pusher-v0.3
+.env/bin/python analysis/archive/n15-pre-layered-2026-09-06/optimize_n15_dynamic_system.py \
+  --config analysis/archive/n15-pre-layered-2026-09-06/dynamic-preheat.json \
+  --output-directory analysis/archive/n15-pre-layered-2026-09-06/n15-pusher-v0.3
 ```
 
 The output CSVs contain the event energy split, trigger settings, achieved

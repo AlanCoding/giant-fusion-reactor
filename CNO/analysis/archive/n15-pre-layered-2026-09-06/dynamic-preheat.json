@@ -1,7 +1,7 @@
 {
   "model_name": "N15 Secondary Pusher 0-D v0.3 dynamic preheat",
-  "rate_library": "../rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
-  "reaction_database": "../reactions/deuterium-production-loop.json",
+  "rate_library": "../../data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
+  "reaction_database": "../../data/reactions/deuterium-production-loop.json",
   "initial_density_kg_m3": 500.0,
   "target_radii_m": [350, 400, 450, 475, 500, 550, 600, 700, 800, 1000],
   "external_n15_fractions": [0.85, 0.90, 0.95, 0.98, 1.0],

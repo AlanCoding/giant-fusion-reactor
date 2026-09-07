@@ -1,27 +1,74 @@
-# N15 Layered Pressure Driver v0.4: First Single-Oven Reference
+# N15 Layered Pressure Driver: Single-Oven Reference Design
 
-[← Analysis](../README.md) · [Previous target-requirement model](n15-dynamic-preheat-v0.3-2026-09-06.md) · [Fuel-cycle archive](../archive/tofel-0d-2026-09-04/README.md)
+[← Archive](README.md) · [Complete-cycle reference](../../results/n15-complete-cycle-reference-v0.5-2026-09-06.md)
 
 ## Result in one paragraph
 
-The p+N15 driver is now an explicit pressure chamber rather than an assumed
-coupling efficiency. A cold CNO sphere is the inner piston, a disposable inert
-tamper is the outer piston, and the burning p+N15 plasma is between them. For
-the difficult C13 -> O16 -> F17 oven, a self-consistent nonzero solution first
-appears at an initial **500-m core radius** on the tested grid. The initial
-outer radius is **573.3 m**: 500 m of CNO target, 62.7 m of p+N15 driver, and
+This reference models the difficult middle reaction stage of the larger CNO
+cycle. Its central region is a **filled sphere of reaction fuel**, not a shell
+or a separate mechanical piston. It initially contains one C13 nucleus, one
+helium-4 nucleus, and one proton per modeled fuel unit. Those ingredients are
+intended to undergo
+
+$$
+{}^{13}\mathrm C+\alpha\rightarrow{}^{16}\mathrm O+n,
+$$
+
+followed during the same compressed event by
+
+$$
+{}^{16}\mathrm O+p\rightarrow{}^{17}\mathrm F+\gamma.
+$$
+
+The fuel sphere is surrounded by a p+N15 fusion-driver layer, which is in turn
+surrounded by an inert tamper layer. Pressure from the burning driver pushes
+the surface of the central fuel inward while pushing the tamper outward. For
+this middle stage, a self-consistent nonzero solution first appears at an
+initial **500-m fuel radius** on the tested grid. The initial
+outer radius is **573.3 m**: 500 m of reaction fuel, 62.7 m of p+N15 driver, and
 10.6 m of a 19,000-kg/m3 reference tamper. It reaches one-million-fold density
 compression, burns 52.4% through the endpoint reaction per attempt, uses
 0.588 external N15 and 0.150 D-T pairs per successful completion, and satisfies
 the conservative simple D ledger with $G_D=1.493$. This is the first
 radius-first reference, not yet a complete-cycle design.
 
-## What was corrected
+```text
+center
+  0.0--500.0 m    filled C13 + helium-4 + proton reaction fuel
+500.0--562.7 m    p + N15 fusion-driver layer
+562.7--573.3 m    inert tamper layer
+beyond 573.3 m    vacuum
+```
 
-The previous v0.3 calculation imposed a scalar fraction of p+N15 energy as
-useful target energy. Its 566-m and 929-m full-system sizes are withdrawn. The
-underlying CNO target energy requirements remain useful, but blanket momentum
-and size must come from this layered calculation.
+## Physical sequence
+
+1. All three regions begin at their stated ordinary-density dimensions.
+2. The p+N15 layer burns and becomes a high-pressure plasma.
+3. That plasma accelerates the surface of the central reaction-fuel sphere
+   inward and the inert tamper outward.
+4. The central sphere contracts approximately uniformly and remains on its
+   cold electron-compression curve during this pressure-drive phase.
+5. At one-million-fold density compression, its radius is about 5 m. Its
+   inward kinetic energy is thermalized and the modeled D-T late match deposits
+   additional heat in the central fuel.
+6. The C13 and O16 reactions proceed during stagnation and early disassembly.
+7. After the shot, unburned fuel, reaction products, N15, and catalyst material
+   are assumed to be recovered and sorted for the next batch.
+
+The terminal cycle reaction
+
+$$
+{}^{15}\mathrm N+p\rightarrow{}^{12}\mathrm C+\alpha
+$$
+
+has not been deleted from the six-reaction nuclear cycle. It occurs in the
+driver layer, so its energy performs mechanical work while its C12 and alpha
+products remain part of the material flow for later reaction stages.
+
+## Zero-dimensional pressure model
+
+The words “inner boundary” below refer only to the moving outer surface of the
+filled fuel sphere. They do not imply a hollow piston or a separate shell.
 
 The pressure model uses two moving boundaries:
 
@@ -29,8 +76,8 @@ $$
 V_d=\frac{4\pi}{3}(b^3-a^3),
 $$
 
-where $a$ is the CNO radius and $b$ is the pusher/tamper interface. The core
-and outer-piston equations are
+where $a$ is the reaction-fuel radius and $b$ is the driver/tamper interface.
+The equations for the fuel surface and tamper are
 
 $$
 \left(\frac35M_c+\frac12M_d\right)\ddot a
@@ -51,7 +98,7 @@ P_d=(\gamma_d-1)\frac{U_d}{V_d},
 \dot U_d=-P_d\dot V_d,
 $$
 
-with $\gamma_d=5/3$. Cold core pressure is the relativistic zero-temperature
+with $\gamma_d=5/3$. Cold fuel pressure is the relativistic zero-temperature
 electron Fermi pressure. These equations conserve total energy numerically to
 about $10^{-8}$ or better in the reference runs.
 
@@ -70,9 +117,9 @@ provides:
 
 - 48.6% of fixed-wall inward kinetic energy;
 - 69.7% of fixed-wall inward impulse;
-- 1.794 Mm/s inward core-surface speed.
+- 1.794 Mm/s inward fuel-surface speed.
 
-Spherical area growth lets the outer piston receive more impulse, while a
+Spherical area growth lets the tamper receive more impulse, while a
 substantial fraction of pusher energy remains as hot plasma at the chosen
 trigger time. Increasing the ratio still helps monotonically:
 
@@ -134,11 +181,11 @@ propagates; that remains unproved.
 
 ## Reference geometry and mass
 
-The selected single-oven target begins at 500 kg/m3.
+The selected single-implosion target begins at 500 kg/m3.
 
 | Region | Initial radial extent | Mass |
 | --- | ---: | ---: |
-| C13 + alpha + proton core | 0--500.0 m | $2.618\times10^{11}$ kg |
+| C13 + alpha + proton reaction fuel | 0--500.0 m | $2.618\times10^{11}$ kg |
 | p+N15 driver, $n_p/n_{N15}=1.5$ | 500.0--562.7 m | $9.246\times10^{10}$ kg |
 | 19,000-kg/m3 inert reference tamper | 562.7--573.3 m | $8.132\times10^{11}$ kg |
 
@@ -153,14 +200,14 @@ At the $C=10^6$ trigger, per initial CNO unit:
 | --- | ---: |
 | Cold electron compression | 0.52227 |
 | Inward target kinetic energy | 0.11436 |
-| Outward piston kinetic energy | 0.50899 |
+| Outward tamper kinetic energy | 0.50899 |
 | Hot energy remaining in p+N15 | 0.38504 |
 | **Initial p+N15 driver energy** | **1.53065** |
 
 The inward kinetic part is deliberately shock-thermalized at the trigger.
-D-T is burned inside the compressed CNO target as a late match. With the
+D-T is burned inside the compressed reaction fuel as a late match. With the
 optimistic assumption that 92.865% of its 14.069-MeV neutron energy is
-deposited in the compressed core, the match supplies a total 1.41814 MeV per
+deposited in the compressed fuel, the match supplies a total 1.41814 MeV per
 initial CNO unit and starts at 85.6 keV.
 
 The target then reaches:
@@ -175,7 +222,7 @@ Unburned CNO material is recovered and retried. Solving the retries
 self-consistently gives exactly the imposed budgets per successful endpoint:
 
 $$
-N15_{pusher}=0.58814,qquad DT=0.15000.
+N15_{pusher}=0.58814,\qquad DT=0.15000.
 $$
 
 ## N14/N15 constraint
@@ -185,18 +232,18 @@ constraint is throughput: each completed N14 capture and O15 decay produces
 one N15 energy carrier. The provisional global split is:
 
 - 0.95 N15/cycle external;
-- 0.05 N15/cycle mixed into oven 1;
-- 0.58814 of the external inventory allocated to this difficult oven 2;
-- 0.36186 left for ovens 1 and 3.
+- 0.05 N15/cycle mixed into the first reaction stage;
+- 0.58814 of the external inventory allocated to this difficult middle stage;
+- 0.36186 left for the first and final stages.
 
-The 500-m solution respects its oven-2 allocation after retry amortization.
+The 500-m solution respects its middle-stage allocation after retry amortization.
 The 400- and 450-m solutions disappear when N15 use, D-T use, and completion
 are solved together: their ignition/retry demand cannot close within those
 per-cycle inventories.
 
 ## Radius sweep
 
-| Initial core radius | Initial outer radius | Endpoint completion | Outcome |
+| Initial fuel radius | Initial outer radius | Endpoint completion | Outcome |
 | ---: | ---: | ---: | --- |
 | 400 m | -- | -- | no self-consistent N15/D-T solution |
 | 450 m | -- | -- | no self-consistent N15/D-T solution |
@@ -206,8 +253,8 @@ per-cycle inventories.
 | 800 m | 956 m | 75.8% | closes |
 | 1000 m | 1206 m | 81.4% | closes |
 
-Thus 500 m is the present absurd-but-concrete single-oven reference. It is not
-yet the minimum complete three-oven plant.
+Thus 500 m is the present absurd-but-concrete single-implosion reference. It is
+not yet the minimum complete plant.
 
 ## Decisive qualifications
 
@@ -218,9 +265,9 @@ conservative handoff:
   uniformly in the driver chamber. The fixed accelerator-lit D-T kernel has
   not been shown to ignite that 63-m layer.
 - **Optimistic:** 92.865% of D-T neutron energy is assigned to the compressed
-  core at the useful time. The old transport calculation established
+  reaction fuel at the useful time. The transport calculation established
   whole-assembly deposition, not this exact spatial and temporal fraction.
-- **Optimistic:** the tamper moves coherently as one piston and has no crushing
+- **Optimistic:** the tamper moves as one coherent shell and has no crushing
   or shock-heating cost.
 - **Conservative:** after the target trigger, continued pressure and the
   0.385-MeV residual energy in the external p+N15 chamber are discarded.
@@ -228,16 +275,16 @@ conservative handoff:
   neutron even while crediting its energy deposition.
 
 The 500-m point fails if D-T neutron energy is not delivered locally enough to
-cross the oven-2 ignition threshold. Neutron placement and the p+N15 ignition
+cross the middle-stage ignition threshold. Neutron placement and the p+N15 ignition
 front are therefore the next two physics gates. Only after those are resolved
-should ovens 1 and 3 be rebalanced around this reference.
+should the first and final reaction stages be rebalanced around this reference.
 
 ## Reproduction
 
 ```bash
-.env/bin/python analysis/scripts/audit_layered_reference.py \
-  --config analysis/data/n15-pusher/layered-reference.json \
-  --output-directory analysis/results/n15-pusher-v0.4
+.env/bin/python analysis/archive/n15-single-stage-layered-v0.4/audit_layered_reference.py \
+  --config analysis/archive/n15-single-stage-layered-v0.4/layered-reference.json \
+  --output-directory analysis/archive/n15-single-stage-layered-v0.4/n15-pusher-v0.4
 ```
 
 The generated CSVs contain the radius fixed points, full pressure-stage energy

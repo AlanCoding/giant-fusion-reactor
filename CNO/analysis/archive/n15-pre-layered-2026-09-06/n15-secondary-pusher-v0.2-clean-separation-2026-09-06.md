@@ -1,6 +1,6 @@
 # N15 Secondary Pusher v0.2: Clean-Separation Audit
 
-[← Analysis](../README.md) · [v0.3 dynamic-preheat model](n15-dynamic-preheat-v0.3-2026-09-06.md) · [Superseded v0.1 audit](n15-secondary-pusher-v0.1-2026-09-05.md) · [Archived D-T-pusher model](../archive/tofel-0d-2026-09-04/README.md)
+[← Archive](README.md) · [v0.3 dynamic-preheat model](n15-dynamic-preheat-v0.3-2026-09-06.md) · [Superseded v0.1 audit](n15-secondary-pusher-v0.1-2026-09-05.md) · [Archived D-T-pusher model](../tofel-0d-2026-09-04/README.md)
 
 ## Short answer
 
@@ -142,9 +142,9 @@ small mixed-N15 match.
 
 ```bash
 MPLCONFIGDIR=/tmp/cno-matplotlib \
-.env/bin/python analysis/scripts/audit_n15_clean_separation.py \
-  --config analysis/data/n15-pusher/clean-separation.json \
-  --output-directory analysis/results/n15-pusher-v0.2
+.env/bin/python analysis/archive/n15-pre-layered-2026-09-06/audit_n15_clean_separation.py \
+  --config analysis/archive/n15-pre-layered-2026-09-06/clean-separation.json \
+  --output-directory analysis/archive/n15-pre-layered-2026-09-06/n15-pusher-v0.2
 ```
 
 The generated CSVs contain every tested temperature, reaction completion,

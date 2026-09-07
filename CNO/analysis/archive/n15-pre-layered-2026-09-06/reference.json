@@ -1,6 +1,6 @@
 {
   "model_name": "N15 Secondary Pusher 0-D v0.1",
-  "rate_library": "../rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
+  "rate_library": "../../data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json",
   "q_p_n15_mev": 4.966,
   "q_p_n15_deposited_mev": 4.966,
   "alpha_energy_mev": 3.7245,
