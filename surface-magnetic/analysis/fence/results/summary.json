@@ -1,0 +1,38 @@
+{
+  "geometry": "alternating infinite wires, pitch a, vacuum field; E=0",
+  "model_sha256": "d8075563a87664ef89fde91a395150fc111003b300254d7e308265b652d9ba84",
+  "orbits": [
+    {
+      "x0": 0.12,
+      "rho_over_pitch": 0.05,
+      "outcome": "returned_to_interior",
+      "duration": 0.99,
+      "dt": 0.001,
+      "maximum_relative_energy_error": 2.3314683517128287e-15
+    },
+    {
+      "x0": 0.5,
+      "rho_over_pitch": 0.05,
+      "outcome": "escaped_through_fence",
+      "duration": 1.101,
+      "dt": 0.001,
+      "maximum_relative_energy_error": 0.0
+    },
+    {
+      "x0": 0.12,
+      "rho_over_pitch": 1.0,
+      "outcome": "escaped_through_fence",
+      "duration": 1.149,
+      "dt": 0.001,
+      "maximum_relative_energy_error": 2.3314683517128287e-15
+    }
+  ],
+  "reference": {
+    "B0_T": 30,
+    "pitch_m": 1,
+    "wire_current_A": 47746482.9338727,
+    "magnetic_pressure_Pa": 358098622.00404525,
+    "proton_rho_at_1keV_m": 0.00015231316371913173,
+    "electron_rho_at_1keV_m": 3.5545370416804224e-06
+  }
+}

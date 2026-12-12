@@ -19,7 +19,7 @@ hydrodynamic expansion and radiation losses.
 
 The seed is therefore an ignition-sufficiency coordinate, not a claim that an
 actual D-T shell deposits that energy uniformly. The required driver model is
-listed in [the seeded-model boundary](../seeded-burn-model.md).
+listed in [the seeded-model boundary](../../seeded-burn-model.md).
 
 ## Physical-density reference geometries
 
@@ -86,3 +86,7 @@ The next model should not continue to require a uniform whole-core seed. The
 [central-ignitor burn-front screen](../../burn-front-screen.md) defines the
 two-zone criterion: a self-heating hot spot, shell ignition, and a front that
 outruns disassembly.
+
+## Companion archived reports
+
+[Primary screen](primary-screen-2026-09-02.md) · [Radiation benchmark](n14-radiation-benchmark-2026-09-02.md) · [Front screen](n14-front-screen-2026-09-03.md)

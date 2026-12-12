@@ -8,7 +8,7 @@
 > Use the [v0.2 clean-separation audit](n15-secondary-pusher-v0.2-clean-separation-2026-09-06.md)
 > for cycle energy bookkeeping.
 
-[← Analysis](../README.md) · [Archived TOFEL-0D result](../archive/tofel-0d-2026-09-04/README.md)
+[← Analysis](../README.md) · [Archived TOFEL-0D result](../tofel-0d-2026-09-04/README.md)
 
 ## Executive result
 
@@ -65,8 +65,8 @@ only because photon trapping is credited optimistically.
 ## 1. Model scope and assumptions
 
 The new model is **N15 Secondary Pusher 0-D v0.1**. It does not modify or
-overwrite TOFEL-0D. The archived result is pinned to Git commit `817fc3b` in
-[`analysis/archive/tofel-0d-2026-09-04/`](../archive/tofel-0d-2026-09-04/README.md).
+overwrite TOFEL-0D. The archived result is pinned to Git commit `7bbb961` in
+[`analysis/archive/tofel-0d-2026-09-04/`](../tofel-0d-2026-09-04/README.md).
 
 The p+N15 target starts uncompressed. Its bulk density uses additive volumes
 of condensed nitrogen at 808 kg/m3 and condensed hydrogen at 70.8 kg/m3:

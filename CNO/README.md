@@ -55,24 +55,31 @@ its neutron is not casually equated with one recovered D inside a hot plasma.
 Scipio and Diocletian are also separated so the slow N14 capture does not carry
 the preceding alpha ash.
 
-## Current status
+## Status of the preserved CNO study
 
-The project is at a clean refactor boundary. The Roman architecture is fixed,
-but it does **not yet have** accepted chamber radii, compression ratios, Trajan
-allocations, DT allowances, or a complete-cycle value of $G_D$.
+The work progressed beyond the initial refactor. The [workbook sequence](analysis/notebooks/roman/README.md)
+and [progress report](ROMAN_PROGRESS_2026-09-12.md) record conditional material
+closure and target/chamber estimates. Those results depend on compression and
+transport assumptions that have not been physically established.
 
-Development now uses a workbook approach: one physical question per notebook,
-with explicit inputs and no hidden transfer of assumptions. The first workbook
-only checks the chamber map and exposes the packaged reaction-rate and neutron
-cross-section data. Constantine burn versus neutron escape is the first major
-physics calculation.
+The subsequent [mechanical simulations](analysis/results/roman-simulation/README.md)
+failed to provide the required compression. The three-shell case reached 22.98-fold
+mean density compression, compared with 23.75 for the simpler flyer; the target
+workbook had assumed approximately millionfold compression. The
+[closed conclusion](ROMAN_PROGRESS_2026-09-12.md#closed-conclusion) freezes that
+compression branch. Its radius corrections are conditional failure estimates,
+not an accepted reference plant.
 
-See:
+The separate [surface magnetic proton-fusion study](../surface-magnetic/README.md)
+is now the new research direction. This CNO workspace remains available for
+provenance and reproducibility. Read its documents in this order:
 
-- [analysis workspace](analysis/README.md);
-- [Python library API](analysis/LIBRARY.md);
-- [Roman workbook sequence](analysis/notebooks/roman/README.md);
-- [workbook 00](analysis/notebooks/roman/00_data_and_cycle_map.ipynb).
+1. [Architecture contract](ROMAN_REFACTOR.md) and [design rationale](ROMAN_DEVELOPMENT.md).
+2. [Progress and final compression conclusion](ROMAN_PROGRESS_2026-09-12.md).
+3. [Workbooks](analysis/notebooks/roman/README.md) and [simulation results](analysis/results/roman-simulation/README.md).
+4. [Outstanding program](ROMAN_TODO.md) and [simulation handoff](ROMAN_SIMULATION_HANDOFF.md), which describe unfinished work, not accepted results.
+
+[Repository overview](../README.md) · [Analysis workspace](analysis/README.md) · [Library API](analysis/LIBRARY.md)
 
 ## Reusable numerical library
 
@@ -123,3 +130,8 @@ must never be accepted on model or author authority alone.
 - [Reaction records](reactions/README.md)
 - [Source provenance](sources/README.md)
 - [Original computational briefs](SEED.md) and [SEED2.md](SEED2.md)
+
+The [optional Ne-20 side branch](Ne_side.md) remains noncanonical and is not part of the main cycle.
+
+The separate [early Codex work package](codex-gpt-5/README.md) and its
+[wrap-up](codex-gpt-5/FINAL_WRAPUP.md) are historical audits, not the Roman reference.

@@ -1,6 +1,6 @@
 # $^{14}$N$(p,\gamma)^{15}$O Radiation Benchmark — 2026-09-02
 
-[← Analysis plan](../README.md) · [Benchmark input](../data/sweeps/n14-radiation-benchmark.json) · [Reaction record](../../reactions/n14-p-g-o15.md)
+[← Analysis plan](../README.md) · [Benchmark input](../../data/sweeps/n14-radiation-benchmark.json) · [Reaction record](../../../reactions/n14-p-g-o15.md)
 
 ## What this adds
 

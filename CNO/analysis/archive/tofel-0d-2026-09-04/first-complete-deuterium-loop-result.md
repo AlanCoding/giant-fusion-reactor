@@ -6,7 +6,7 @@
 > additive zero-temperature-degeneracy plus classical-electron heat model.
 > It is retained to make the numerical disconnect auditable. The consistent
 > finite-temperature EOS and grouped-implosion correction is documented in
-> [the follow-up audit](results/eos-grouping-ledger-audit-2026-09-04.md).
+> [the follow-up audit](eos-grouping-ledger-audit-2026-09-04.md).
 
 ## Scope
 

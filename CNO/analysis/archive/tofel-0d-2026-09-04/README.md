@@ -4,11 +4,12 @@ This directory freezes the conclusion of the D-T-pushed **Three-Oven
 Finite-EOS Ledger (TOFEL-0D)** before development of the p+N15 secondary
 pusher began.
 
-The complete source, inputs, generated tables, tests, and narrative at the
-archive boundary are preserved by Git commit:
+The source, inputs, compact evidence, tests, and narrative at the archive
+boundary are preserved by the rewritten Git commit below. Bulk generated output
+is subject to the [repository cleanup policy](../../../../docs/repository-maintenance.md):
 
 ```text
-817fc3b Some finishing touches
+7bbb961 Some finishing touches
 ```
 
 The principal reports are now stored beside this README:
@@ -21,7 +22,7 @@ The principal reports are now stored beside this README:
 To inspect or rerun the exact archived tree without disturbing current work:
 
 ```bash
-git worktree add /tmp/cno-tofel-0d 817fc3b
+git worktree add /tmp/cno-tofel-0d 7bbb961
 ```
 
 The machine-readable headline values are in `result-summary.json`. Later

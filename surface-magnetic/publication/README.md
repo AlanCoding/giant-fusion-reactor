@@ -1,0 +1,53 @@
+# Publication Draft and Illustrations
+
+[← Study overview](../README.md) · [Read the draft](blog-draft.md)
+
+The draft is a follow-up to the earlier posts, with only enough CNO background
+to explain the change in direction. It does not repeat those posts or present
+the new concept as a solved reactor. Publication is not performed by this repo task.
+
+Each figure is supplied as an editable SVG and a 180 dpi PNG. Captions and
+accessible alt text accompany their uses in the draft and radial results report. All figures are original generated
+illustrations, not reproductions of the cited papers.
+
+| Figure | Purpose | Files |
+|---|---|---|
+| Magnetic boundary | Introduce the architecture and its open mechanisms | [SVG](figures/01-magnetic-boundary.svg) · [PNG](figures/01-magnetic-boundary.png) |
+| Radiation gate | Explain why volume scaling cannot fix a thin volumetric deficit | [SVG](figures/02-radiation-gate.svg) · [PNG](figures/02-radiation-gate.png) |
+| Opacity and gravity | Distinguish diagnostic length scales from a viable radius | [SVG](figures/03-opacity-and-gravity.svg) · [PNG](figures/03-opacity-and-gravity.png) |
+| Density trade | Show the price of weaker gas-pressure magnets | [SVG](figures/04-density-trade.svg) · [PNG](figures/04-density-trade.png) |
+
+Rebuild using [the analysis instructions](../analysis/README.md). The first
+figure exaggerates skin thickness and does not specify a coil topology; the
+other figures display bounded calculations or explicitly conditional scalings.
+Before publishing, insert links to the author's earlier posts if desired and
+adapt the first-person wording to the rest of the series.
+
+## Radial model follow-up figures
+
+The [radial results report](../research/radial-equilibrium.md) adds two original
+figure pairs. These show formal model solutions with explicit validity limits.
+
+| Figure | Files |
+|---|---|
+| Formal equilibrium sizes | [SVG](figures/05-radial-equilibrium-sizes.svg) · [PNG](figures/05-radial-equilibrium-sizes.png) |
+| Radial transport profiles | [SVG](figures/06-radial-equilibrium-profiles.svg) · [PNG](figures/06-radial-equilibrium-profiles.png) |
+
+## Nonideal matter and magnetic-fence additions
+
+The publication draft now incorporates the [nonideal surface results](../research/nonideal-surface.md)
+and a [magnetic-fence deep dive](../research/picket-fence.md). These are original
+calculated illustrations, with equations and reproducible generators.
+
+| Figure | Purpose | Files |
+|---|---|---|
+| Nonideal equilibrium sizes | Show surviving mathematical roots and their failed physical checks | [SVG](figures/07-nonideal-equilibrium-sizes.svg) · [PNG](figures/07-nonideal-equilibrium-sizes.png) |
+| Radiating-surface test | Separate a temperature match from an outgoing radiative flux | [SVG](figures/08-radiating-surface-test.svg) · [PNG](figures/08-radiating-surface-test.png) |
+| Picket-fence field | Show computed field lines, open channels and local penetration length | [SVG](figures/09-picket-fence-field.svg) · [PNG](figures/09-picket-fence-field.png) |
+| Particle trajectories | Show reflection, channel escape and motion along conductors | [SVG](figures/10-picket-fence-orbits.svg) · [PNG](figures/10-picket-fence-orbits.png) |
+| Loss geometry | Explain line/point aperture bookkeeping and cell-count scaling | [SVG](figures/11-picket-fence-loss-geometry.svg) · [PNG](figures/11-picket-fence-loss-geometry.png) |
+
+Rebuild figures 07–08 with [the nonideal instructions](../analysis/nonideal/README.md)
+and 09–11 with [the fence instructions](../analysis/fence/README.md). The field-line
+spacing is illustrative. Particle paths are actual test-particle integrations,
+but are not a measured thermal ensemble or confinement-time prediction.

@@ -952,8 +952,9 @@ Example:
 ```markdown
 [← Project overview](../README.md)
 
-Previous: [`15N(p,α)12C`](n15-p-a-c12.md)  
-Next: [`13N(p,γ)14O`](n13-p-g-o14.md)
+Previous: [`15N(p,α)12C`](reactions/n15-p-a-c12.md)
+
+Next: [`13N(p,γ)14O`](reactions/n13-p-g-o14.md)
 ```
 
 ---

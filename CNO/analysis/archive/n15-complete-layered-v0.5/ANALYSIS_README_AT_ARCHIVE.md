@@ -9,7 +9,7 @@ zero-dimensional implosion and disassembly model.
 ## Active v2 model: N15 secondary pusher
 
 The active model family is **N15 Secondary Pusher 0-D**. Its current
-[complete-cycle reference](results/n15-complete-cycle-reference-v0.5-2026-09-06.md)
+[complete-cycle reference](n15-complete-cycle-reference-v0.5-2026-09-06.md)
 contains three separate physical implosions. Across them, the N15 driver burns
 sum to exactly one terminal reaction, the D-T late matches sum to 0.15 burn,
 all catalyst intermediates close, replacement tritium closes, and the net D
@@ -52,7 +52,7 @@ $$
 
 This ordering preserves the physical question: *how large a collected condensed target must be, and to what final radius it must be compressed, to burn usefully?*
 
-The detailed [Phase-1 specification](phase-1-static-sweep.md) defines inputs, loops, outputs, and completion criteria.
+The detailed [Phase-1 specification](../../phase-1-static-sweep.md) defines inputs, loops, outputs, and completion criteria.
 
 Development order:
 
@@ -61,11 +61,11 @@ Development order:
 3. Radiation, particle-transport, and pusher-coupling refinements.
 4. Searches for minimum target size, minimum D-T expenditure, maximum net D production, maximum net energy, and minimum machinery dependence.
 
-The [input-data contract](data/README.md) and its first [D-T pusher card](data/reactions/dt.json) now make the first missing fields machine-visible. Run `python3 analysis/scripts/audit_inputs.py` from the repository root to see which reaction cards are ready for a numerical sweep.
+The [input-data contract](../../data/README.md) and its first [D-T pusher card](../../data/reactions/dt.json) now make the first missing fields machine-visible. Run `python3 analysis/scripts/audit_inputs.py` from the repository root to see which reaction cards are ready for a numerical sweep.
 
-The [input-status matrix](input-status.md) identifies the exact missing fields for every hot implosion reaction; it is the working checklist for bringing them into the same model.
+The [input-status matrix](../../input-status.md) identifies the exact missing fields for every hot implosion reaction; it is the working checklist for bringing them into the same model.
 
-The [next-stage plan](next-stage.md) sequences rate ingestion, a stated EOS approximation, the two primary target definitions, and the first coupled $^{12}$C/$^{13}$N/$^{14}$O sweep. It keeps the hydrogen-blanket transport calculation as a parallel, separate track.
+The [next-stage plan](../../next-stage.md) sequences rate ingestion, a stated EOS approximation, the two primary target definitions, and the first coupled $^{12}$C/$^{13}$N/$^{14}$O sweep. It keeps the hydrogen-blanket transport calculation as a parallel, separate track.
 
 ## Python model package
 
@@ -81,7 +81,7 @@ python3 -m venv .env
 ```
 
 The primary reaction entries are now pinned in
-[`data/rate-libraries/`](data/rate-libraries/primary-reaclib-default-2026-06-09.json),
+[`data/rate-libraries/`](../../data/rate-libraries/primary-reaclib-default-2026-06-09.json),
 including the upstream snapshot hash. Run the first screening calculation with:
 
 ```bash
@@ -93,7 +93,7 @@ including the upstream snapshot hash. Run the first screening calculation with:
 This writes the full $^{12}$C/$^{13}$N/$^{14}$O product ledger for the two
 target inventory cases across their material-derived $\rho_0$ values and the
 $R_0$ and $R_c$ grids.
-$T_i$ is derived by the [compression-temperature closure](temperature-closure.md),
+$T_i$ is derived by the [compression-temperature closure](../../temperature-closure.md),
 not scanned independently. The CSV marks every row as a screening result because the REACLIB
 snapshot does not state a validated temperature interval and the EOS closure
 is deliberately provisional.
@@ -108,9 +108,9 @@ The first time-domain radiation benchmark is $^{14}$N$(p,\gamma)^{15}$O:
 
 It evolves fuel density, burn, a gray gamma-photon reservoir, optical depth,
 photon number density, deposited photon energy, and escaped photon energy.
-The [seeded-burn model](seeded-burn-model.md) defines the new boundary between
+The [seeded-burn model](../../seeded-burn-model.md) defines the new boundary between
 an assumed D-T ignition seed and the question of self-sustained CNO burn.
-The next [central-ignitor burn-front screen](burn-front-screen.md) replaces
+The next [central-ignitor burn-front screen](../../burn-front-screen.md) replaces
 whole-core uniform heating with a hot-spot-plus-cold-shell criterion.
 Run its first $^{14}$N reference sweep with:
 
@@ -120,7 +120,7 @@ Run its first $^{14}$N reference sweep with:
   --output analysis/results/n14-front-reference.csv
 ```
 
-The [first front-screen result](results/n14-front-screen-2026-09-03.md)
+The [first front-screen result](../n14-uniform-seed-0d/n14-front-screen-2026-09-03.md)
 documents its deliberately provisional gamma-transport boundary.
 
 `notebooks/` and `results/` are reserved for reproducible analysis assets.
@@ -128,7 +128,7 @@ documents its deliberately provisional gamma-transport boundary.
 ## Complete deuterium-loop screen
 
 The first complete-loop calculator covers only the
-[deuterium-production loop](../fuel-cycle/README.md#deuterium-production-loop-only).
+[deuterium-production loop](../../../fuel-cycle/README.md#deuterium-production-loop-only).
 It treats its six hot reactions as six separately configured, D-T-pushed
 targets and normalizes every cost to one successful traversal of the entire
 loop. Run it with:
@@ -144,7 +144,7 @@ The first CSV is the D/T cycle figure of merit. The second exposes each
 stage's reactivity, characteristic and hydrodynamic times, burn parameter,
 burn fraction, compression/heating energies, and D-T use. Generated CSV files
 are ignored by Git; the exact reference conclusions are recorded in
-[`RESULTS.md`](RESULTS.md).
+[original complete-loop result](../tofel-0d-2026-09-04/first-complete-deuterium-loop-result.md).
 
 Inputs are intentionally editable JSON. In particular, the reference file
 exposes $(R_0,C,T_i)$ independently for every stage, neutron-capture
@@ -156,10 +156,10 @@ DD reactions and charges all deuterons used. The latter is a nuclear-material
 lower bound: it does not yet charge a separate driver for the DD makeup plant.
 
 The underlying desired network and support reactions are structured in
-[`data/reactions/deuterium-production-loop.json`](data/reactions/deuterium-production-loop.json).
+[`data/reactions/deuterium-production-loop.json`](../../data/reactions/deuterium-production-loop.json).
 Forward rates come from the selected subset of the pinned JINA REACLIB default
 snapshot in
-[`data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json`](data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json).
+[`data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json`](../../data/rate-libraries/deuterium-loop-reaclib-default-2026-06-09.json).
 The subset is reproducibly extracted, after checking the full snapshot's
 SHA-256 digest, by `scripts/extract_deuterium_loop_rates.py`.
 
@@ -224,10 +224,10 @@ with:
 ```
 
 Its point audit, optimum, and parity decomposition are in
-[`results/deuterium-loop-audit-2026-09-04.md`](results/deuterium-loop-audit-2026-09-04.md).
+[`results/deuterium-loop-audit-2026-09-04.md`](../tofel-0d-2026-09-04/deuterium-loop-audit-2026-09-04.md).
 That document preserves the historical additive-EOS result. The subsequent
 finite-EOS, temporal-grouping, and expanded-flow audit is in
-[`results/eos-grouping-ledger-audit-2026-09-04.md`](results/eos-grouping-ledger-audit-2026-09-04.md).
+[`results/eos-grouping-ledger-audit-2026-09-04.md`](../tofel-0d-2026-09-04/eos-grouping-ledger-audit-2026-09-04.md).
 
 The grouped-event calculation is reproduced with:
 
@@ -239,7 +239,7 @@ The grouped-event calculation is reproduced with:
 
 The fixed three-oven neutron-recovery, H-blanket, pusher-state, and
 energy-deposition audit is in
-[`results/neutron-recovery-and-deposition-audit-2026-09-04.md`](results/neutron-recovery-and-deposition-audit-2026-09-04.md).
+[`results/neutron-recovery-and-deposition-audit-2026-09-04.md`](../tofel-0d-2026-09-04/neutron-recovery-and-deposition-audit-2026-09-04.md).
 Reproduce its generated CSVs with:
 
 ```bash

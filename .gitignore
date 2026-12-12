@@ -1,1 +1,10 @@
 __pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env/
+.pytest_cache/
+.DS_Store
+# Reproducible scratch output, not source data or publication figures.
+**/generated/
+CNO/analysis/archive/n15-pre-layered-2026-09-06/n15-pusher-v0.1/n15-pusher-fixed-t-sweep.csv

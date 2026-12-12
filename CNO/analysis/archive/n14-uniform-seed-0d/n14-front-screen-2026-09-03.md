@@ -1,6 +1,6 @@
 # ¹⁴N(p,γ)¹⁵O Central-Hotspot Front Screen — 2026-09-03
 
-[← Analysis plan](../README.md) · [Model boundary](../burn-front-screen.md) · [Input sweep](../data/sweeps/n14-front-reference.json) · [Reaction record](../../reactions/n14-p-g-o15.md)
+[← Analysis plan](../README.md) · [Model boundary](../../burn-front-screen.md) · [Input sweep](../../data/sweeps/n14-front-reference.json) · [Reaction record](../../../reactions/n14-p-g-o15.md)
 
 ## What changed
 

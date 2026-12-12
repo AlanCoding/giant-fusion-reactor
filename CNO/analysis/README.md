@@ -2,10 +2,12 @@
 
 [← Project overview](../README.md) · [Roman architecture](../ROMAN_REFACTOR.md) · [Library API](LIBRARY.md)
 
-The active work has entered a new model family: the **Roman five-chamber
-mainline**. No pre-Roman dimensions, N15 allocations, or deuterium-gain result
-are inherited as a conclusion. Reusable equations and evaluated nuclear data
-remain available through the Python library.
+This workspace preserves the **Roman five-chamber** calculations. The workbook
+ledger reached conditional closure, but the tested compression mechanisms did
+not realize the assumed target conditions. See the [study status](../README.md)
+and [frozen compression conclusion](../ROMAN_PROGRESS_2026-09-12.md#closed-conclusion).
+The new [surface magnetic study](../../surface-magnetic/README.md) is independent.
+No pre-Roman dimensions or deuterium-gain results are inherited automatically.
 
 ## Current architecture contract
 
@@ -21,14 +23,14 @@ The distributed Trajan mantle uses N15(p,alpha)C12 around the central targets.
 It is a common driver and catalyst-return reaction, not a sixth central
 chemistry. Baseline Roman work does not combine central reactions.
 
-Constantine is the first priority because it must satisfy two competing
+The workbook program prioritizes Constantine because it must satisfy two competing
 requirements: burn enough C13 before disassembly while allowing the neutron to
 leave the hot central fuel and become recoverable D in physically separate
 hydrogen. Hydrogen is therefore explicitly excluded from its central fuel.
 
 ## Workbook method
 
-Active calculations live under [`notebooks/roman/`](notebooks/roman/). Each
+The preserved calculations live under [`notebooks/roman/`](notebooks/roman/). Each
 workbook owns one separable question, states its assumptions at the top, reads
 versioned package datasets, and writes no hidden result into a later workbook.
 The first workbook inventories the accepted chamber map, reaction data, rates,
@@ -82,8 +84,11 @@ topologies are not active defaults.
 .env/bin/python -m unittest discover -s analysis/tests -v
 ```
 
-The Roman work has not yet produced an optimized chamber size, Trajan
-allocation, DT allowance, or complete-cycle value of G_D. Workbook 100 now
-adds preliminary chamber/radiator screening numbers to the Workbook-40 target
-cards, but prompt blast and wall-lifetime physics can overturn them. The final
-values will be built incrementally and reviewed in the workbooks.
+Workbook material-closure and chamber/radiator estimates remain conditional on
+the target cards. They are not a physically closed reference design. The later
+mechanical failures and the limits of each result card must be read alongside
+the workbook estimates; see the [result index](results/roman-simulation/README.md).
+
+## Code and simulation navigation
+
+[Analysis scripts](scripts/README.md) · [Spatial simulations](simulations/roman/README.md) · [Simulation test gates](tests/simulation/README.md)

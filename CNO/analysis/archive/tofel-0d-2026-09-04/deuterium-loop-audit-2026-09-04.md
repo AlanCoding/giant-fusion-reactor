@@ -1,6 +1,6 @@
 # Deuterium-Loop Point Audit and Screening Optimization
 
-[← Analysis](../README.md) · [Initial complete-loop result](../RESULTS.md)
+[← Analysis](../README.md) · [Initial complete-loop result](first-complete-deuterium-loop-result.md)
 
 > **Historical additive-EOS audit:** this file records the result that prompted
 > the EOS and architecture investigation. Its 4.83 and 21.34 values are not the

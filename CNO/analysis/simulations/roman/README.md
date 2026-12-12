@@ -58,3 +58,7 @@ while a fixed-energy 1:2:8 pulse staircase tests deliberate late loading. It
 does not outperform the simpler flyer and is closed as a failed route toward
 the required compression. Further tuning is deferred until a low-entropy,
 shock-coalescing pressure model exists.
+
+## Run resources
+
+[← Analysis](../../README.md) · [Scenario index](scenarios/README.md) · [Configurations](configs/README.md) · [Launch scripts](scripts/README.md) · [Result cards](../../results/roman-simulation/README.md)

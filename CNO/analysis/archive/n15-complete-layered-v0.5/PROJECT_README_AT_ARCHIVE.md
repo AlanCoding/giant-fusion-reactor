@@ -49,7 +49,7 @@ ledger.
 
 ## What has been simulated
 
-Only the [deuterium-production loop](fuel-cycle/README.md#deuterium-production-loop-only)
+Only the [deuterium-production loop](../../../fuel-cycle/README.md#deuterium-production-loop-only)
 is in scope for the current calculations. The work uses deliberately small
 zero-dimensional models: each compressed target is represented by bulk
 density, temperature, composition, reaction rates, and a hydrodynamic dwell
@@ -74,7 +74,7 @@ oven or a conventional steady-burning reactor.
 ## Current v2 direction: an N15 secondary pusher
 
 The D-T-pusher result has now been frozen in the
-[TOFEL-0D archive](analysis/archive/tofel-0d-2026-09-04/README.md). The new
+[TOFEL-0D archive](../tofel-0d-2026-09-04/README.md). The new
 model family, **N15 Secondary Pusher 0-D**, asks a different question: can a
 small, accelerator-lit D-T kernel ignite a much larger uncompressed layer of
 protons and internally manufactured N15?
@@ -127,7 +127,7 @@ actual spherical calculation gives about 69.7% at the chosen compression
 trigger because the outer area grows and energy remains in the hot driver.
 The tamper still provides enough momentum leverage to reach the trigger.
 
-See the [complete-cycle reference design](analysis/results/n15-complete-cycle-reference-v0.5-2026-09-06.md)
+See the [complete-cycle reference design](n15-complete-cycle-reference-v0.5-2026-09-06.md)
 for the physical layout, radii, masses, compression states, allocation, and
 expanded material ledger.
 
@@ -163,7 +163,7 @@ That was an abject material-economy failure. The important diagnostic was that
 N14 was only 22.6% of the total. Most of the loss came from paying for another
 extreme pusher and another uniformly heated target at every nominal reaction
 step. The historical result is retained in the
-[legacy point audit](analysis/results/deuterium-loop-audit-2026-09-04.md); it
+[legacy point audit](../tofel-0d-2026-09-04/deuterium-loop-audit-2026-09-04.md); it
 is not the current model result.
 
 ### 3. The bookkeeping and electron-EOS audit
@@ -195,7 +195,7 @@ At the frozen representative point, grouping alone reduced pusher use to
 $P=0.31534$ D-T burns per completed cycle. With only charged products and
 recoils depositing locally, the old support assumptions gave $G_D=0.794$.
 The detailed EOS, reaction-time, grouping, and expanded-flow results are in the
-[three-oven audit](analysis/results/eos-grouping-ledger-audit-2026-09-04.md).
+[three-oven audit](../tofel-0d-2026-09-04/eos-grouping-ledger-audit-2026-09-04.md).
 
 ### 5. Neutron transport exposed the pusher-timing problem
 
@@ -249,7 +249,7 @@ reactor-performance claim.
 
 The full cross-section, H-blanket, pusher-state, deposition, and double-counting
 audit is in the
-[neutron-recovery and deposition report](analysis/results/neutron-recovery-and-deposition-audit-2026-09-04.md).
+[neutron-recovery and deposition report](../tofel-0d-2026-09-04/neutron-recovery-and-deposition-audit-2026-09-04.md).
 
 ### 7. N15 became the main pressure driver
 
@@ -318,19 +318,19 @@ with reproducible inputs, source provenance, scripts, tests, and explicit
 model boundaries so that neither human nor AI judgment has to be accepted on
 authority alone.
 
-The original project brief is preserved in [SEED.md](SEED.md). The revised
-computational brief that redirected the work is [SEED2.md](SEED2.md).
+The original project brief is preserved in [SEED.md](../../../SEED.md). The revised
+computational brief that redirected the work is [SEED2.md](../../../SEED2.md).
 
 ## Navigate
 
-- [Architecture](architecture.md): reactor philosophy and collection-limited scaling.
-- [Cryogenic target architecture](target-architecture.md): core, D-T pusher, and material-state assumptions.
-- [Implosion physics](implosion/README.md): ignition, burn, transport, and propagation notes.
-- [Deuterium-production fuel cycle](fuel-cycle/README.md#deuterium-production-loop-only): the reaction and isotope pathway in scope.
-- [Model](model.md): the original deliberately simple one-zone screening model.
-- [Analysis](analysis/README.md): current reproducible numerical work and reports.
-- [Reactions](reactions/README.md): records for the important hot reactions.
-- [Sources](sources/README.md): provenance for quantitative inputs.
+- [Architecture](../../../architecture.md): reactor philosophy and collection-limited scaling.
+- [Cryogenic target architecture](../../../target-architecture.md): core, D-T pusher, and material-state assumptions.
+- [Implosion physics](../../../implosion/README.md): ignition, burn, transport, and propagation notes.
+- [Deuterium-production fuel cycle](../../../fuel-cycle/README.md#deuterium-production-loop-only): the reaction and isotope pathway in scope.
+- [Model](../../../model.md): the original deliberately simple one-zone screening model.
+- [Analysis](../../README.md): current reproducible numerical work and reports.
+- [Reactions](../../../reactions/README.md): records for the important hot reactions.
+- [Sources](../../../sources/README.md): provenance for quantitative inputs.
 
 ## Current question
 

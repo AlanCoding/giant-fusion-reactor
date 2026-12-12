@@ -1,6 +1,6 @@
 # Primary-Screen Update — 2026-09-02
 
-[← Analysis plan](../README.md) · [Sweep input](../data/sweeps/primary-reference.json) · [Primary branch control](../../fuel-cycle/n13-branch-control.md)
+[← Analysis plan](../README.md) · [Sweep input](../../data/sweeps/primary-reference.json) · [Primary branch control](../../../fuel-cycle/n13-branch-control.md)
 
 ## What ran
 
@@ -17,7 +17,7 @@ over the static hydrodynamic dwell estimate. The two uncompressed reference
 balls have fixed material-derived densities: $663.98\ \mathrm{kg\,m^{-3}}$
 for $^{12}$C+$p$ and $415.39\ \mathrm{kg\,m^{-3}}$ for $^{12}$C+$2p$.
 The only geometric sweep axes are $R_0$ and $R_c$; compressed temperature is
-derived from the current [cold-isentrope + 30% heating closure](../temperature-closure.md).
+derived from the current [cold-isentrope + 30% heating closure](../../temperature-closure.md).
 
 The generated CSV is intentionally ignored by Git because it is reproducible:
 

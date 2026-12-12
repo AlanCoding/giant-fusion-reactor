@@ -5,7 +5,7 @@
 > **Superseded for whole-system radii:** v0.3 prescribed pusher-to-target
 > coupling and therefore did not calculate the momentum exchange that sets
 > pusher and tamper size. Its CNO target requirements and preheating results
-> remain useful. Use the [v0.4 layered pressure-driver reference](n15-layered-reference-v0.4-2026-09-06.md)
+> remain useful. Use the [v0.4 layered pressure-driver reference](../n15-single-stage-layered-v0.4/n15-layered-reference-v0.4-2026-09-06.md)
 > for the current single-oven geometry.
 
 ## Short answer

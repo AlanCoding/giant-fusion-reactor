@@ -1,13 +1,13 @@
 # Ten-Percent Ignition Budget
 
-[← Implosion physics](README.md) · [N14 worked card](README.md#worked-0-d-card-14np15o) · [D–T pusher ledger](dt-pusher.md) · [N15 reaction record](../reactions/n15-p-a-c12.md)
+[← Implosion physics](README.md) · [N14 worked card](README.md#worked-0-d-card-¹⁴npγ¹⁵o) · [D–T pusher ledger](dt-pusher.md) · [N15 reaction record](../reactions/n15-p-a-c12.md)
 
 ## Constraint
 
 Reset the first-pass architecture around this hard requirement:
 
 $$
-E_{m driver;and;compression}leq0.10E_{m full;reaction;burn}.
+E_{\mathrm{driver\ and\ compression}}\leq0.10E_{\mathrm{full\ reaction\ burn}}.
 $$
 
 The 10% includes D–T-driver losses, radiation conversion, compression work,
@@ -20,7 +20,7 @@ ideal complete-local-deposition temperature scale is 540 keV. Therefore a
 perfect uniform deposit to temperature T has the lower-bound fraction
 
 $$
-rac{E_{m thermal}}{E_{m full}}approxrac{T}{540 mathrm{keV}}.
+\frac{E_{\mathrm{thermal}}}{E_{\mathrm{full}}}\approx\frac{T}{540\,\mathrm{keV}}.
 $$
 
 | Uniform target temperature | Fraction of full N14 burn energy | Compatible with 10% before compression work? |
@@ -41,7 +41,7 @@ coupling.
 At fixed target mass and hotspot temperature, the simple screen has
 
 $$
-rac{	au_{m burn}}{5t_{m hydro}}proptoho^{-2/3}.
+\frac{\tau_{\mathrm{burn}}}{5t_{\mathrm{hydro}}}\propto\rho^{-2/3}.
 $$
 
 The final column gives density needed to make the initial 50%-burn time equal
@@ -63,7 +63,7 @@ reduces the required density multiplier by S^(3/2).
 If only mass fraction f_h is initially hot, the optimistic thermal fraction is
 
 $$
-rac{E_h}{E_{m full}}approx f_hrac{T_h}{540 mathrm{keV}}.
+\frac{E_h}{E_{\mathrm{full}}}\approx f_h\frac{T_h}{540\,\mathrm{keV}}.
 $$
 
 A 50-keV hotspot containing 10% of the core mass costs about 0.93% of N14 full
@@ -76,7 +76,7 @@ radial N14 screen does not demonstrate that.
 ¹⁵N(p,alpha)¹²C is a more normal self-heating reaction:
 
 $$
-{}^{15}mathrm N+pightarrow{}^{12}mathrm C+alpha+4.966 mathrm{MeV}.
+{}^{15}\mathrm{N}+p\rightarrow{}^{12}\mathrm{C}+\alpha+4.966\,\mathrm{MeV}.
 $$
 
 Both prompt products are charged. Two-body kinematics gives about 3.72 MeV to

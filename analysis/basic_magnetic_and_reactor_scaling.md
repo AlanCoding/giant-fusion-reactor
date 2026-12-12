@@ -396,7 +396,7 @@ B(a) = B0 (a0 / a)
 
 The dedicated note and plot are here:
 
-- [analysis/orbit_ratio_constraint.md](/home/arominge/repos/giant_fusion/analysis/orbit_ratio_constraint.md)
+- [analysis/orbit_ratio_constraint.md](orbit_ratio_constraint.md)
 
 ## 8) Design consequence
 
@@ -566,7 +566,7 @@ That will separate:
 
 The 2 m and 50 m comparison table lives with the figures:
 
-- [analysis/active_area_plots.md](/home/arominge/repos/giant_fusion/analysis/active_area_plots.md)
+- [analysis/active_area_plots.md](active_area_plots.md)
 
 ## 10) Wall area as the hard requirement
 
@@ -680,7 +680,7 @@ It also makes the calibration point explicit:
 
 The companion workbook and plots are:
 
-- [analysis/scripts/active_area_workbook.py](/home/arominge/repos/giant_fusion/analysis/scripts/active_area_workbook.py)
-- [analysis/active_area_plots.md](/home/arominge/repos/giant_fusion/analysis/active_area_plots.md)
+- [analysis/scripts/active_area_workbook.py](scripts/active_area_workbook.py)
+- [analysis/active_area_plots.md](active_area_plots.md)
 
 This is the version to use when you want the scaling argument without sneaking in a radius.

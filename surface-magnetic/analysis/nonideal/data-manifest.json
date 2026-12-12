@@ -1,0 +1,11 @@
+{
+  "eos_archive_url": "https://perso.ens-lyon.fr/gilles.chabrier/DirEOS/DirEOS2021.tar.gz",
+  "eos_archive_sha256": "45f316790ce20d5d1ce0abee4db308521b5bfdc5526d0997141a2784834feeff",
+  "opacity_url": "https://raw.githubusercontent.com/amrvac/amrvac/master/src/tables/OPAL_tables/GN93hz",
+  "files": {
+    "TABLE_H_TP_v1": "0215333ff5d727e9059dc474ef2b615e3dee62af5a16a2dab037ee181a2ff892",
+    "TABLE_H_Trho_v1": "0fc0b10bb7db6067728f1d7f6ca3dea04f35f8041a346d743e6425e23c8dbd58",
+    "README": "06cf2b11ad41d98002de460054b9ec9a45b17868f67551c5fd9869bfa9832cda",
+    "GN93hz": "8c69ef83dd70936a3df4cd87375309bf90e92c8c48515583f4f16de5dac95053"
+  }
+}

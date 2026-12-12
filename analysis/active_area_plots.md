@@ -127,7 +127,7 @@ The radius sweep still needs a cross-field transport closure. This section adds
 the missing radial-loss estimate without pretending the plasma edge is the main
 geometric object.
 It is the detailed workbook version of the same wall-loading / beta-limited
-closure summarized in [accepted_closures/beta_wall_fill_scaling.md](/home/arominge/repos/giant_fusion/analysis/accepted_closures/beta_wall_fill_scaling.md).
+closure summarized in [accepted_closures/beta_wall_fill_scaling.md](accepted_closures/beta_wall_fill_scaling.md).
 The summary table now tracks `beta`, and the companion note adds a separate
 confinement-time and total-quantity bookkeeping view.
 
@@ -168,7 +168,7 @@ This is the same real-unit coil burden proxy, now evaluated after the transport 
 ![Fusion Tube Scaling: Magnet Burden](assets/fill_sweep/15_active_area_coil_burden.svg)
 
 The full turnover and total-quantity bookkeeping is in
-[confinement_time_and_totals.md](/home/arominge/repos/giant_fusion/analysis/confinement_time_and_totals.md).
+[confinement_time_and_totals.md](confinement_time_and_totals.md).
 
 ## Scenario Summary Table
 
@@ -183,7 +183,7 @@ This first table names the three cases in plain language.
 ## Total Quantity Table
 
 This is the 1 TWe plant-level bookkeeping table.
-The values are the same ones expanded in [confinement_time_and_totals.md](/home/arominge/repos/giant_fusion/analysis/confinement_time_and_totals.md).
+The values are the same ones expanded in [confinement_time_and_totals.md](confinement_time_and_totals.md).
 The tube length is still set by the conservative wall-loading anchor, so it is
 longer than the earlier 12 km intuition.
 The reference wall-loading ceiling is `3 MW/m^2` average here, with
@@ -253,4 +253,4 @@ For now, `B` and `beta` are the cleanest high-level operating numbers.
 ## Stability Issues
 
 The giant tube introduces its own stability questions. The main ones are
-tracked in [giant_tube_stability_issues.md](/home/arominge/repos/giant_fusion/analysis/giant_tube_stability_issues.md).
+tracked in [giant_tube_stability_issues.md](giant_tube_stability_issues.md).

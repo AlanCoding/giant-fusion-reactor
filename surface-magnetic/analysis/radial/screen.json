@@ -1,0 +1,15 @@
+{
+  "model_version": "radial-gray-v1",
+  "central_temperatures_keV": [0.5, 1.0, 1.5, 2.0],
+  "central_densities_m3": [1e20, 1e24, 1e28, 1e30, 2e31, 3e31, 4e31, 4.5e31, 5e31, 6e31, 8e31, 1e32, 3e32, 1e33, 1e34],
+  "transport_closures": ["radiative", "efficient"],
+  "maximum_radius_m": 1e17,
+  "minimum_temperature_K": 3000,
+  "notes": [
+    "No external heating; zero particle leakage; no magnetic field in the interior.",
+    "Equilibrium pp-I energy credit is optimistic and is not a startup solution.",
+    "A grey freely emitting boundary converts arriving heat into photons; its transition layer is unresolved.",
+    "Formal roots outside the ideal ionized LTE EOS remain recorded with flags.",
+    "The smallest sampled radius is not an optimum or a physical minimum."
+  ]
+}

@@ -1,6 +1,6 @@
 # N15 Layered Pressure Driver: Complete-Cycle Reference Design
 
-[← Analysis](../README.md) · [Fuel-cycle definition](../../fuel-cycle/README.md#deuterium-production-loop-only)
+[← Analysis](../README.md) · [Fuel-cycle definition](../../../fuel-cycle/README.md#deuterium-production-loop-only)
 
 ## Reference result
 
