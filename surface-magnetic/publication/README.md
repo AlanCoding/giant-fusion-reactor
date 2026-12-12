@@ -1,10 +1,16 @@
-# Publication Draft and Illustrations
+# Picket-Fence Post: Draft and Illustrations
 
 [← Study overview](../README.md) · [Read the draft](blog-draft.md)
 
-The draft is a follow-up to the earlier posts, with only enough CNO background
-to explain the change in direction. It does not repeat those posts or present
-the new concept as a solved reactor. Publication is not performed by this repo task.
+This is the **unpublished next post** in the
+[Giant Fusion series on Medium](https://medium.com/@alanse/list/giant-fusion-b3102b191f7f).
+It picks up the magnetic-fence idea at the end of
+[My Disposition on Implosion Hydrogen Fusion](https://alanse.medium.com/my-disposition-on-implosion-hydrogen-fusion-bb4991df74a8).
+This third attempt asks whether a large plasma surrounded by small magnetic
+elements could support a civilian power plant using ordinary hydrogen. The
+confinement idea comes from existing fusion literature. A working reactor size
+has not been established.
+The editable text is in [blog-draft.md](blog-draft.md); the figures below accompany it.
 
 Each figure is supplied as an editable SVG and a 180 dpi PNG. Captions and
 accessible alt text accompany their uses in the draft and radial results report. All figures are original generated
@@ -12,16 +18,14 @@ illustrations, not reproductions of the cited papers.
 
 | Figure | Purpose | Files |
 |---|---|---|
-| Magnetic boundary | Introduce the architecture and its open mechanisms | [SVG](figures/01-magnetic-boundary.svg) · [PNG](figures/01-magnetic-boundary.png) |
-| Radiation gate | Explain why volume scaling cannot fix a thin volumetric deficit | [SVG](figures/02-radiation-gate.svg) · [PNG](figures/02-radiation-gate.png) |
-| Opacity and gravity | Distinguish diagnostic length scales from a viable radius | [SVG](figures/03-opacity-and-gravity.svg) · [PNG](figures/03-opacity-and-gravity.png) |
-| Density trade | Show the price of weaker gas-pressure magnets | [SVG](figures/04-density-trade.svg) · [PNG](figures/04-density-trade.png) |
+| Magnetic boundary | Show the plasma, surrounding magnets, and possible losses | [SVG](figures/01-magnetic-boundary.svg) · [PNG](figures/01-magnetic-boundary.png) |
+| Radiation losses | Explain why a larger volume cannot help when each part loses more heat than fusion supplies | [SVG](figures/02-radiation-gate.svg) · [PNG](figures/02-radiation-gate.png) |
+| Radiation trapping and gravity | Show when each may matter, without claiming a working reactor size | [SVG](figures/03-opacity-and-gravity.svg) · [PNG](figures/03-opacity-and-gravity.png) |
+| Density and magnetic field | Show how lowering the gas density changes the required field and reactor size | [SVG](figures/04-density-trade.svg) · [PNG](figures/04-density-trade.png) |
 
 Rebuild using [the analysis instructions](../analysis/README.md). The first
 figure exaggerates skin thickness and does not specify a coil topology; the
 other figures display bounded calculations or explicitly conditional scalings.
-Before publishing, insert links to the author's earlier posts if desired and
-adapt the first-person wording to the rest of the series.
 
 ## Radial model follow-up figures
 

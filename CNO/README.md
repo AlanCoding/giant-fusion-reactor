@@ -1,15 +1,35 @@
-# Proton-Burning Fuel Cycle Study
+# Fusion-Driven Implosions: the Roman Design
 
-This repository investigates whether a deliberately engineered CNO-like
-fusion cycle could use ordinary hydrogen as its bulk feedstock while minimizing
-consumption of scarce deuterium and tritium.
+[← Repository overview](../README.md)
 
-This is not presently a reactor design or a claim of practical fusion. The
-immediate purpose is to build small, auditable physics models that reveal which
-reaction stages can work, what target sizes they demand, and whether the full
-isotope ledger can ever close.
+This folder contains the second attempt in the Giant Fusion series: using
+ordinary hydrogen as the main fuel of an enormous civilian power plant in space.
+It followed the long-tube magnetic reactor study, but took a different approach.
 
-## The street-level version
+I ruled out the earlier magnetic designs for this purpose because of optically
+thin radiative cooling: hard radiation escapes before the plasma can reabsorb
+it, preventing self-sustaining ignition in the proton-burning conditions I was
+considering. That choice was mine, not an AI recommendation.
+
+The alternative was a sequence of implosions driven by other fusion reactions.
+After each stage, the reaction products would be recovered and reprocessed for
+the next stage. The resulting carbon–nitrogen–oxygen (CNO) fuel cycle is called
+the **Roman design**. Its goal is a net surplus of neutrons that can be captured
+in ordinary hydrogen to make deuterium, after accounting for fuel used to drive
+the implosions.
+
+The prospects are very dim: the fuel-ball radius may need to exceed 500 km,
+and even that is not an established working size. The models did not demonstrate
+the required compression. Detailed results below describe particular assumptions
+and stages, not a proven reactor size.
+
+The published posts are
+[Is Power from Pure-Proton Fusion Possible?](https://alanse.medium.com/is-power-from-pure-proton-fusion-possible-1986bc28c013)
+and [My Disposition on Implosion Hydrogen Fusion](https://alanse.medium.com/my-disposition-on-implosion-hydrogen-fusion-bb4991df74a8).
+The next attempt, [magnetic picket-fence confinement](../surface-magnetic/README.md),
+has its own folder.
+
+## How the fuel cycle works
 
 Carbon, nitrogen, and oxygen nuclei circulate through a chain of reactions.
 Ordinary protons are added along the way. One special reaction releases a
@@ -27,9 +47,9 @@ make. A useful design must therefore close the C/N/O catalyst inventory, N15
 driver inventory, D and T ledgers, neutron destinations, and recovery process—not
 merely release fusion energy.
 
-## Current architecture: the Roman five-chamber mainline
+## Modeled architecture: the Roman five-chamber cycle
 
-The accepted architecture is specified in [ROMAN_REFACTOR.md](ROMAN_REFACTOR.md).
+The modeled architecture is specified in [ROMAN_REFACTOR.md](ROMAN_REFACTOR.md).
 It uses five distinct central fuel chemistries:
 
 1. **Caesar:** C12(p,gamma)N13, followed by recovered N13 decay to C13.
@@ -70,9 +90,9 @@ workbook had assumed approximately millionfold compression. The
 compression branch. Its radius corrections are conditional failure estimates,
 not an accepted reference plant.
 
-The separate [surface magnetic proton-fusion study](../surface-magnetic/README.md)
-is now the new research direction. This CNO workspace remains available for
-provenance and reproducibility. Read its documents in this order:
+The unpublished [picket-fence follow-up](../surface-magnetic/publication/blog-draft.md)
+explores a magnetic boundary and direct proton–proton burning. This CNO workspace
+preserves the calculations behind the earlier posts. Read its documents in this order:
 
 1. [Architecture contract](ROMAN_REFACTOR.md) and [design rationale](ROMAN_DEVELOPMENT.md).
 2. [Progress and final compression conclusion](ROMAN_PROGRESS_2026-09-12.md).

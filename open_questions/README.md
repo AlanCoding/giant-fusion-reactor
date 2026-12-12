@@ -2,11 +2,13 @@
 
 [← Repository overview](../README.md)
 
-This folder contains historical prompts for unresolved parts of the original
-linear magnetic design. New proton-fusion questions live in the
+This folder contains questions put to AIs while refining the original long-tube
+magnetic power plant. That design remained unfinished. Questions for the third
+attempt, magnetic picket-fence confinement, are in the
 [surface-magnetic research plan](../surface-magnetic/research/roadmap.md).
 
-Current prompts:
+Original prompts:
+
 - [centerline_stability_prompt.md](./centerline_stability_prompt.md)
 - [radial_drift_prompt.md](./radial_drift_prompt.md)
 

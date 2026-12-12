@@ -2,8 +2,11 @@
 
 [← Repository overview](../README.md)
 
-These notes concern the earlier deuterium-fueled magnetic concepts. Their
-transport closures do not apply automatically to surface-confined proton fusion.
+These calculations belong to the first attempt: scaling up a civilian magnetic
+fusion power plant in space, mostly as a long tube using deuterium fuel. They
+examine how size changes confinement, power output, and the amount of material
+needed. The design remained unfinished, and a benefit over other energy sources
+was not established.
 
 Read [basic scaling](basic_magnetic_and_reactor_scaling.md), then the
 [accepted beta and wall-fill closure](accepted_closures/beta_wall_fill_scaling.md),

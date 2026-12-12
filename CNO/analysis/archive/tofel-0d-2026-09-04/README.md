@@ -5,8 +5,7 @@ Finite-EOS Ledger (TOFEL-0D)** before development of the p+N15 secondary
 pusher began.
 
 The source, inputs, compact evidence, tests, and narrative at the archive
-boundary are preserved by the rewritten Git commit below. Bulk generated output
-is subject to the [repository cleanup policy](../../../../docs/repository-maintenance.md):
+boundary are preserved by the Git commit below:
 
 ```text
 7bbb961 Some finishing touches

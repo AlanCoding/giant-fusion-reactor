@@ -7,12 +7,16 @@ reference-design results.
 The reusable reaction, EOS, and time-evolution source remains in the active
 Python package because the layered model builds on that numerical machinery.
 
-## Bulk output policy
+## Regenerating bulk output
 
-The 25 MB `n15-pusher-v0.1/n15-pusher-fixed-t-sweep.csv` was removed from local
-history in the [repository cleanup](../../../../docs/repository-maintenance.md).
-`audit_n15_pusher.py` and `reference.json` remain, alongside compact optimum
-tables and figures. Reproduce bulk output into an ignored `generated/` directory.
+The bulk `n15-pusher-v0.1/n15-pusher-fixed-t-sweep.csv` is excluded from Git.
+`audit_n15_pusher.py` and `reference.json` reproduce it; compact optimum tables
+and figures are retained. From the repository root, with the CNO dependencies
+installed, write bulk output into an ignored `generated/` directory:
+
+```bash
+PYTHONPATH=CNO/analysis/src python CNO/analysis/archive/n15-pre-layered-2026-09-06/audit_n15_pusher.py --config CNO/analysis/archive/n15-pre-layered-2026-09-06/reference.json --output-directory CNO/analysis/archive/n15-pre-layered-2026-09-06/generated
+```
 
 ## Archived reports
 

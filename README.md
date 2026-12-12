@@ -1,44 +1,70 @@
-# Giant Fusion Research
+# Giant Fusion
 
-Studies of very large fusion systems, including ways to use ordinary hydrogen
-as the bulk fuel. These are exploratory calculations, not demonstrated reactors.
+This repository contains the calculations, code, and illustrations behind my
+[Giant Fusion posts on Medium](https://medium.com/@alanse/list/giant-fusion-b3102b191f7f).
+The subject is civilian fusion power plants built in microgravity, with power
+outputs of a terawatt of electricity (TWe) or more. These are not propulsion
+systems. There have been three distinct attempts.
 
-## Start here
+## 1. Scaling up a fusion power plant
 
-| Study | What it asks | Present status |
-|---|---|---|
-| [Surface magnetic proton fusion](surface-magnetic/README.md) | Could a nearly field-free hydrogen sphere burn through the proton–proton chain inside a magnetic boundary? | New analytical feasibility study; no viable minimum radius established |
-| [Artificial CNO fuel cycle](CNO/README.md) | Can staged reactions close the fuel ledger while producing deuterium from hydrogen? | Conditional workbook closure; tested implosion mechanisms failed to supply the assumed compression |
-| [Original magnetic designs](design/original-design-review.md) | How might enormous deuterium-fueled linear or toroidal reactors scale? | Historical concept comparison and transport estimates |
+I started by asking several AIs what a fusion power plant could look like if
+it were allowed to be enormous and did not have to be built on Earth. I compared
+the answers and kept refining the design that made the most sense to me. Most
+of that work became a long-tube magnetic reactor, although other arrangements
+were never fully ruled out and the design was never finished.
 
-For the new idea, read the [blog draft](surface-magnetic/publication/blog-draft.md),
-then the [latest nonideal surface results](surface-magnetic/research/nonideal-surface.md)
-and [magnetic-fence analysis](surface-magnetic/research/picket-fence.md).
-The [original handoff](surface-magnetic/research/HANDOFF.md) is preserved verbatim.
+The attraction was that increasing the size appeared to resolve much of the
+particle-confinement problem. But even if that worked, it would not necessarily
+give fusion an advantage over other sources of energy.
 
-## Earlier work and its limits
+The post is [Design of 1 TWe Fusion Power Plant](https://alanse.medium.com/design-of-1-twe-fusion-power-plant-1ed9cea853d8).
+The [original AI answers](answers/README.md), [designs](design/README.md),
+[scaling calculations](analysis/README.md), and [unresolved questions](open_questions/README.md)
+belong to this first attempt.
 
-The CNO studies established useful conditional size and material constraints.
-Their favorable isotope ledgers did not establish a working compression mechanism.
-The latest [Roman progress report](CNO/ROMAN_PROGRESS_2026-09-12.md#closed-conclusion)
-freezes the tested multi-shell branch: 22.98-fold mean density compression was
-slightly worse than the simpler flyer's 23.75, far below the assumed millionfold
-compression. Its approximately 34 km initial Diocletian fuel radius at the lower
-compression quantifies that model's failure, not a universal hydrogen-fusion limit.
+## 2. Burning ordinary hydrogen through fusion-driven implosions
 
-The new study inherits those lessons, not the CNO reaction network or implosion
-assumptions. Its separate questions are nuclear heating, photon transport,
-surface confinement, gravity, and support of the boundary pressure.
+The second attempt asked a different question: could a sufficiently large
+reactor burn ordinary hydrogen—protons—as its main fuel? I ruled out the
+long-tube design and similar approaches at the outset. That was my decision,
+not a conclusion supplied by the AIs. The problem was **optically thin radiative
+cooling**: hard radiation, including bremsstrahlung X-rays, escapes the plasma.
+For the proton-burning conditions under consideration, those losses prevent
+self-sustaining ignition. Better confinement of charged particles does not
+confine the photons.
 
-## Repository map
+Instead, I investigated enormous, multi-stage implosions driven by other fusion
+reactions. The reaction products would be recovered and reprocessed between
+stages in a controlled fuel cycle involving carbon, nitrogen, and oxygen (CNO).
+The aim was to produce a net surplus of neutrons, which could then be captured
+in ordinary hydrogen to make deuterium. This is the **Roman design**.
 
-- [analysis](analysis/README.md): original magnetic scaling notes, scripts, and figures.
-- [design](design/README.md): original concept review, linear design, and Blender source.
-- [open questions](open_questions/README.md): historical linear-confinement questions.
-- [answers](answers/README.md): original model responses to [the prompt](PROMPT.md).
-- [CNO](CNO/README.md): staged fuel cycles, numerical library, workbooks, and archives.
-- [surface-magnetic](surface-magnetic/README.md): new proton-fusion research and publication assets.
-- [repository maintenance](docs/repository-maintenance.md): output policy, cleanup record, and history mapping.
+The prospects are very dim. The fuel-ball radius may need to exceed 500 km,
+and I have not demonstrated that even that scale would work. The calculations
+have not established the compression required for a working reactor. That
+number is a sense of the proposed scale, not a proven minimum size.
 
-Keep compact evidence, input data, source code, and publication figures in Git.
-Keep temporary sweeps, notebook checkpoints, and large simulation histories out.
+The proposal is described in
+[Is Power from Pure-Proton Fusion Possible?](https://alanse.medium.com/is-power-from-pure-proton-fusion-possible-1986bc28c013),
+and its problems in
+[My Disposition on Implosion Hydrogen Fusion](https://alanse.medium.com/my-disposition-on-implosion-hydrogen-fusion-bb4991df74a8).
+The supporting work is in [CNO](CNO/README.md).
+
+## 3. Magnetic picket-fence confinement
+
+The current attempt uses a magnetic picket fence: many small magnets or current
+loops around the outside of a large plasma, leaving most of its interior nearly
+free of magnetic field. This is an existing idea from the fusion literature,
+not my invention.
+
+I am investigating whether it offers a better route to both a giant power plant
+and ordinary-hydrogen fuel. The hope is to confine the plasma at its boundary
+while making the interior large and dense enough to retain and reabsorb radiation.
+The magnets themselves do not stop photons. Whether the whole arrangement can
+sustain fusion, and at what size, remains unresolved.
+
+The [picket-fence post is still a draft](surface-magnetic/publication/blog-draft.md)
+and is not yet in the Medium list. Its [calculations and research notes](surface-magnetic/README.md)
+and [SVG/PNG illustrations](surface-magnetic/publication/README.md) are in
+`surface-magnetic/`.

@@ -12,10 +12,8 @@ architecture.
 | [n15-single-stage-layered-v0.4](n15-single-stage-layered-v0.4/README.md) | First explicit pressure-driver/tamper reference |
 | [n15-complete-layered-v0.5](n15-complete-layered-v0.5/README.md) | Last three-implosion complete-cycle reference before Roman |
 
-Bulk generated output belongs in ignored `generated/` subdirectories. The
-25 MB fixed-temperature N15 sweep and notebook checkpoints were removed from
-local Git history in the [2026-12-04 cleanup](../../../docs/repository-maintenance.md).
+Bulk generated output belongs in ignored `generated/` subdirectories.
 Compact reference tables, reports, source data, and scripts remain tracked.
-Historical commit references were translated using the saved rewrite map;
-those trees retain source and compact evidence, not the purged bulk outputs.
+See the [N15 archive instructions](n15-pre-layered-2026-09-06/README.md#regenerating-bulk-output)
+to regenerate the fixed-temperature sweep.
 

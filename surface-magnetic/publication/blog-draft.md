@@ -1,23 +1,43 @@
-# Could a Magnetic Boundary Sustain an Artificial Hydrogen Star
+# Could a Magnetic Picket Fence Sustain an Artificial Hydrogen Star?
 
-*Draft for a follow-up post · 4 December 2026*
+*Unpublished draft for the [Giant Fusion series](https://medium.com/@alanse/list/giant-fusion-b3102b191f7f) · Updated 11 December 2026*
 
-The earlier approaches in this series tried to make ordinary hydrogen useful
-through staged nuclear reactions and enormous implosions. They produced some
-interesting fuel ledgers and size constraints, but the compression calculations
-were much less encouraging. A favorable list of nuclear reactions is not enough
-if the machine cannot create the conditions those reactions need.
+This series is about civilian fusion power plants built in microgravity, where
+we can consider machines far larger than anything we would build on Earth.
+The goal is electricity, not propulsion, and a terawatt or more is acceptable.
 
-I want to investigate a different possibility: a continuously burning sphere
-of hydrogen, surrounded by a thin magnetic boundary. Its interior would be
-mostly free of magnetic field. The magnets would sit around the outside, in
-many small cells, rather than filling the entire volume with a strong field.
+I began by asking several AIs how such a plant might work. I compared their
+answers and refined them, mostly toward a long-tube magnetic reactor. That
+[first design study](https://alanse.medium.com/design-of-1-twe-fusion-power-plant-1ed9cea853d8)
+was never finished. Large size appeared to resolve much of the confinement
+problem, but did not establish an advantage over other energy sources.
 
-The question is whether enough size can make that arrangement useful for the
-proton–proton chain, the process that turns ordinary hydrogen into helium in
-stars. Kilometers, thousands of kilometers, and planetary dimensions are all
-worth examining. So far, there is no demonstrated working size. The first
-calculation instead makes the next obstacle unusually clear: radiation.
+Next I asked a different question: could we burn ordinary hydrogen as the main
+fuel? I ruled out the long tube and similar designs at the outset. That was my
+decision. The obstacle was optically thin radiative cooling: hard radiation,
+including bremsstrahlung X-rays, escapes the plasma and prevents self-sustaining
+ignition in the proton-burning conditions I was considering.
+
+I instead explored [fusion-driven implosions](https://alanse.medium.com/is-power-from-pure-proton-fusion-possible-1986bc28c013),
+with reaction products recovered and reprocessed between stages. This became
+the Roman design: a controlled carbon–nitrogen–oxygen fuel cycle intended to
+produce a net surplus of neutrons for making deuterium from ordinary hydrogen.
+Its prospects are very dim. The fuel ball may need a radius above 500 km, and
+I cannot demonstrate that even that would work. The
+[implosion follow-up](https://alanse.medium.com/my-disposition-on-implosion-hydrogen-fusion-bb4991df74a8)
+describes why the compression calculations did not establish a working reactor.
+
+This is the third attempt: magnetic picket-fence confinement. The idea already
+exists in the fusion literature; it is not mine. Many small magnetic elements
+surround a large plasma, leaving most of its interior nearly free of magnetic
+field. I want to find out whether this can provide a better route to both a
+giant power plant and ordinary-hydrogen fuel.
+
+The hope is to confine particles at the boundary while making the interior
+large and dense enough to retain and reabsorb radiation. Magnets do not stop
+photons. The calculations here begin with the direct proton–proton chain in
+pure hydrogen, rather than the staged CNO fuel cycle. They have not yet
+established a physically credible working size.
 
 ![A conceptual hydrogen sphere with a nearly field-free core, magnetic cells around its surface, and labels for leakage, photons, and external support.](figures/01-magnetic-boundary.png)
 
@@ -25,7 +45,7 @@ calculation instead makes the next obstacle unusually clear: radiation.
 individual magnetic cells remain much smaller. This is a schematic, not a
 calculated magnetic topology or temperature profile.*
 
-## What size might buy
+## How increasing the size could help
 
 A sphere's volume grows as the cube of its radius, while its surface grows as
 the square. More specifically, its volume divided by surface area is R/3.
@@ -123,7 +143,7 @@ Photons still need opacity or material absorption; the fence does not reflect
 them magnetically. The [fence technical note](../research/picket-fence.md) gives
 the equations, dimensional examples, tests and limits behind these illustrations.
 
-## Ordinary hydrogen is extraordinarily slow fuel
+## Why proton–proton fusion is slow
 
 The opening reaction of the proton–proton chain converts one of two protons
 into a neutron, producing deuterium, a positron, and a neutrino. That weak
@@ -193,7 +213,7 @@ self-consistent version of that temperature and pressure structure. Counting
 locally emitted radiation as lost after it is reabsorbed would be wrong;
 assuming all trapped radiation is harmless would also be wrong.
 
-## A cooler edge would have to emerge from the physics
+## Calculating the temperature at the boundary
 
 A hot center surrounded by cooler plasma is attractive because the particles
 reaching the magnetic boundary would carry less thermal energy. But a cool edge
@@ -296,7 +316,7 @@ size, degeneracy pressure, or a blackbody endpoint is insufficient to establish
 a working reactor. The model now exposes the surface-conversion failure instead
 of hiding it inside a boundary assumption.
 
-## What would make this worth continuing
+## What remains to be calculated
 
 The next step is a finite-efficiency treatment of convection near the surface,
 with supported dense-envelope opacity and electron conductivity. It must connect

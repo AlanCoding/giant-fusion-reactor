@@ -1,27 +1,34 @@
-# Surface Magnetic Proton Fusion
+# Magnetic Picket Fence
 
 [← Repository overview](../README.md)
 
-Can a sufficiently large, thermal hydrogen plasma burn through the proton–proton
-chain inside a thin magnetic boundary? This study treats density and size as
-variables, including astronomical scales. **No physically credible minimum radius
-or viable reactor has been established.**
+This is the third attempt in the [Giant Fusion series](https://medium.com/@alanse/list/giant-fusion-b3102b191f7f).
+The first explored giant magnetic power plants, mostly a long-tube design. The
+second tried to burn ordinary hydrogen through fusion-driven implosions, but did
+not establish the compression needed to make the fuel cycle work.
 
-The first restricted calculation finds that optically thin hydrogen at
-0.5–2 keV loses far more energy through bremsstrahlung than it gains even with
-conditional equilibrium pp-I heating. That rejects this optically thin regime;
-it does not settle higher temperatures or radiation-trapping configurations.
+Here the idea is to surround a large plasma with many small magnetic elements,
+confining it near the surface while leaving most of the interior nearly free
+of magnetic field. This **magnetic picket fence** comes from the existing fusion
+literature; it is not an invention of this project. The aim is still a civilian
+power plant in space, with ordinary hydrogen as fuel.
 
-The [nonideal EOS and explicit-atmosphere calculation](research/nonideal-surface.md)
-now follows the first ideal radial screen. Compact mathematical roots remain,
-but none of the 40 scanned cases passes all physical checks; a temperature match
-alone does not establish an emitting surface. The [magnetic-fence analysis](research/picket-fence.md)
-adds computed field lines, 3D particle trajectories, and the distinction between
-local field penetration and global confinement.
+The hope is that this arrangement can combine particle confinement with an
+interior large and dense enough to retain radiation. Magnetic fields do not
+confine photons: the plasma must absorb and re-emit them. The present thermal
+models test the direct proton–proton chain, rather than the staged CNO cycle
+used in the implosion study.
+
+The [blog post is an unpublished draft](publication/blog-draft.md), with
+[SVG and PNG illustrations](publication/README.md). No credible minimum reactor
+size has been established. The calculations so far show that freely escaping
+radiation overwhelms fusion heating in the tested conditions. Models that allow
+radiation to be trapped have also not yet produced a physically consistent
+solution all the way to the radiating surface.
 
 ## Reading order
 
-1. [Publication draft](publication/blog-draft.md): the developing follow-up blog post, with original figures.
+1. [Publication draft](publication/blog-draft.md): the unpublished picket-fence post, with original figures.
 2. [Nonideal EOS and surface results](research/nonideal-surface.md): latest candidate sizes and why no minimum is established.
 3. [Magnetic picket fence](research/picket-fence.md): fields, orbits, loss geometry and engineering scales.
 4. [First radial calculation](research/radial-equilibrium.md): preserved ideal-EOS baseline.
@@ -34,7 +41,7 @@ local field penetration and global confinement.
 ```text
 surface-magnetic/
   README.md
-  research/       handoff, equations, references, and research gates
+  research/       handoff, equations, references, and open questions
   analysis/       independent Python screen and compact numerical results
   publication/    editable blog draft and figure guide
     figures/      eleven original figures, each in SVG and PNG
@@ -42,4 +49,3 @@ surface-magnetic/
 
 Run instructions and validation are in [analysis/README.md](analysis/README.md).
 [Publication assets](publication/README.md) include captions and alt text.
-No CNO implosion solver, reaction rate, or confinement assumption is imported.
