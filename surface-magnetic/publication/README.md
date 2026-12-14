@@ -10,10 +10,26 @@ This third attempt asks whether a large plasma surrounded by small magnetic
 elements could support a civilian power plant using ordinary hydrogen. The
 confinement idea comes from existing fusion literature. A working reactor size
 has not been established.
-The editable text is in [blog-draft.md](blog-draft.md); the figures below accompany it.
+The editable text is in [blog-draft.md](blog-draft.md). It is a short explanation
+of the concept with three images; the detailed calculations remain in the research notes.
 
-Each figure is supplied as an editable SVG and a 180 dpi PNG. Captions and
-accessible alt text accompany their uses in the draft and radial results report. All figures are original generated
+## The three blog images
+
+1. **Overall arrangement:** [PNG](figures/13-magnetic-sphere-concept.png) · [SVG](figures/13-magnetic-sphere-concept.svg).
+   A hydrogen sphere, a nearly field-free interior, and magnetic elements around the surface.
+2. **Field lines:** [PNG](figures/12-picket-fence-concept.png) · [SVG](figures/12-picket-fence-concept.svg).
+   The field panel from figure 09, without titles, labels, axes, or the second graph.
+3. **Spherical coil arrangements:** [PNG](figures/14-spherical-coil-arrangements.png) · [SVG](figures/14-spherical-coil-arrangements.svg).
+   Latitude rings compared with separate local coils. These are wire layouts, not calculated field lines.
+
+All three have captions and alt text in the draft. Rebuild them with
+[publication_figures.py](../analysis/fence/publication_figures.py), following
+the [fence analysis instructions](../analysis/fence/README.md).
+
+## Technical figures
+
+These figures support the research notes and are not included in the short post.
+All figures are supplied as editable SVGs and 180 dpi PNGs. They are original
 illustrations, not reproductions of the cited papers.
 
 | Figure | Purpose | Files |
@@ -39,8 +55,8 @@ figure pairs. These show formal model solutions with explicit validity limits.
 
 ## Nonideal matter and magnetic-fence additions
 
-The publication draft now incorporates the [nonideal surface results](../research/nonideal-surface.md)
-and a [magnetic-fence deep dive](../research/picket-fence.md). These are original
+The [nonideal surface results](../research/nonideal-surface.md)
+and [magnetic-fence analysis](../research/picket-fence.md) use these original
 calculated illustrations, with equations and reproducible generators.
 
 | Figure | Purpose | Files |

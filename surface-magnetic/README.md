@@ -28,7 +28,7 @@ solution all the way to the radiating surface.
 
 ## Reading order
 
-1. [Publication draft](publication/blog-draft.md): the unpublished picket-fence post, with original figures.
+1. [Publication draft](publication/blog-draft.md): a short introduction to the concept, with three illustrations.
 2. [Nonideal EOS and surface results](research/nonideal-surface.md): latest candidate sizes and why no minimum is established.
 3. [Magnetic picket fence](research/picket-fence.md): fields, orbits, loss geometry and engineering scales.
 4. [First radial calculation](research/radial-equilibrium.md): preserved ideal-EOS baseline.
@@ -44,7 +44,7 @@ surface-magnetic/
   research/       handoff, equations, references, and open questions
   analysis/       independent Python screen and compact numerical results
   publication/    editable blog draft and figure guide
-    figures/      eleven original figures, each in SVG and PNG
+    figures/      three blog illustrations and eleven technical figures, in SVG and PNG
 ```
 
 Run instructions and validation are in [analysis/README.md](analysis/README.md).
